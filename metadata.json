@@ -1,0 +1,6 @@
+{
+  "name": "Dual Apps Manager Pro",
+  "description": "Create and manage secure, isolated secondary profiles or cloned app instances using official Android APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
